@@ -1,0 +1,10 @@
+---
+- name: Test AWX playbook
+  hosts: all
+  gather_facts: false
+
+  tasks:
+    - name: Print hello message
+      debug:
+        msg: "Hello from AWX Job Template"
+
